@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <title>Benjiasajt</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #1f4037, #99f2c8);
+            color: white;
+            text-align: center;
+            padding: 50px;
+        }
+
+        header {
+            margin-bottom: 50px;
+        }
+
+        h1 {
+            font-size: 50px;
+            text-shadow: 2px 2px 5px black;
+        }
+
+        p {
+            font-size: 20px;
+            margin-bottom: 40px;
+        }
+
+        .termekek {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .termek {
+            background-color: rgba(0,0,0,0.4);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.5);
+            width: 300px;
+        }
+
+        .termek img {
+            width: 100%;
+            border-radius: 15px;
+            margin-bottom: 20px;
+        }
+
+        .termek h2 {
+            font-size: 26px;
+            margin-bottom: 10px;
+        }
+
+        .termek p {
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+
+        .termek button {
+            padding: 15px 30px;
+            font-size: 18px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            background-color: #ff6f61;
+            color: white;
+            transition: 0.3s;
+        }
+
+        .termek button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 20px #fff;
+        }
+
+        footer {
+            margin-top: 50px;
+            padding: 20px;
+            background-color: rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Benjiasajt</h1>
+    <p>Kattints a gombra a vásárláshoz!</p>
+</header>
+
+<div class="termekek">
+    <div class="termek">
+        <img src="termek1.jpg" alt="E88 Nova">
+        <h2>E88 Nova</h2>
+        <p>Ár: 15000 Ft</p>
+        <button onclick="window.open('https://www.vinted.hu/items/7601324977-e88-nova', '_blank')">
+            Vásárlás Vinteden
+        </button>
+    </div>
+
+    <div class="termek">
+        <img src="termek2.jpg" alt="Timberland Pénztárca">
+        <h2>Timberland Pénztárca</h2>
+        <p>Ár: 9000 Ft</p>
+        <button onclick="window.open('https://www.vinted.hu/items/7573535971-timberland-penztarca', '_blank')">
+            Vásárlás Vinteden
+        </button>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2025 Benjiasajt</p>
+</footer>
+
+</body>
+</html>
